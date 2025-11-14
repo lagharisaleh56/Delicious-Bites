@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact Us — Delicious Bites VIP</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=80&q=60" class="logo" alt="logo">
+      <div>
+        <h1>Delicious Bites</h1>
+        <p class="tag">Fast Food • Premium • Pakistan</p>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <a href="index.html"><i class="fas fa-home"></i> Home</a>
+      <a href="menu.html"><i class="fas fa-utensils"></i> Menu</a>
+      <a href="about.html"><i class="fas fa-info-circle"></i> About</a>
+      <a href="contact.html" class="active"><i class="fas fa-phone"></i> Contact</a>
+    </nav>
+  </header>
+
+  <main class="contact-page">
+    <!-- Contact Hero -->
+    <section class="contact-hero">
+      <div class="container">
+        <h1>Get In Touch</h1>
+        <p class="hero-subtitle">We're here to help and answer any questions you might have</p>
+      </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="contact-content">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- Contact Form -->
+          <div class="contact-form-section">
+            <h2>Send us a Message</h2>
+            <form id="contactForm" class="contact-form">
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+              </div>
+              
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <select id="subject" name="subject">
+                  <option value="">Select a subject</option>
+                  <option value="general">General Inquiry</option>
+                  <option value="complaint">Complaint</option>
+                  <option value="feedback">Feedback</option>
+                  <option value="catering">Catering Service</option>
+                  <option value="franchise">Franchise Inquiry</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              
+              <div class="form-group">
+                <label for="message">Message *</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell us how we can help you..." required></textarea>
+              </div>
+              
+              <button type="submit" class="btn primary large">
+                <i class="fas fa-paper-plane"></i> Send Message
+              </button>
+            </form>
+            
+            <div id="responseMsg" class="response-message"></div>
+          </div>
+
+          <!-- Contact Info -->
+          <div class="contact-info-section">
+            <h2>Contact Information</h2>
+            
+            <div class="contact-info">
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div class="contact-details">
+                  <h4>Main Branch</h4>
+                  <p>Gulshan<br>Nawabshah, Pakistan</p>
+                </div>
+              </div>
+              
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-phone"></i>
+                </div>
+                <div class="contact-details">
+                  <h4>Phone Numbers</h4>
+                  <p>0344-3312189<br>0322-3216217</p>
+                </div>
+              </div>
+              
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div class="contact-details">
+                  <h4>Email Address</h4>
+                  <p>lagharimuhammadsaleh345@gmail.com<br>
+                </div>
+              </div>
+              
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-clock"></i>
+                </div>
+                <div class="contact-details">
+                  <h4>Opening Hours</h4>
+                  <p>Monday - Sunday<br>9:00 AM - 2:00 AM</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Quick Actions -->
+            <div class="quick-contact-actions">
+              <h3>Quick Actions</h3>
+              <div class="action-buttons">
+                <button class="btn action-btn" onclick="window.location.href='tel:02112345678'">
+                  <i class="fas fa-phone"></i>
+                  Call Now
+                </button>
+                <button class="btn action-btn" onclick="window.open('https://wa.me/923001234567', '_blank')">
+                  <i class="fab fa-whatsapp"></i>
+                  WhatsApp
+                </button>
+                <button class="btn action-btn" onclick="window.open('https://maps.google.com', '_blank')">
+                  <i class="fas fa-map-marker-alt"></i>
+                  Get Directions
+                </button>
+              </div>
+            </div>
+
+            <!-- Social Links -->
+            <div class="contact-social">
+              <h3>Follow Us</h3>
+              <div class="social-links">
+                <a href="#" class="social-link">
+                  <i class="fab fa-facebook"></i>
+                </a>
+                <a href="#" class="social-link">
+                  <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="social-link">
+                  <i class="fab fa-tiktok"></i>
+                </a>
+                <a href="#" class="social-link">
+                  <i class="fab fa-youtube"></i>
+                </a>
+              </div>
+            </div>
+          </div>

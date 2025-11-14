@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Delicious Bites — Premium Fast Food</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="brand">
+      <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=80&q=60" alt="logo" class="logo">
+      <div>
+        <h1>Delicious Bites</h1>
+        <p class="tag">Fast Food • Premium • Pakistan</p>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <a href="index.html" class="active"><i class="fas fa-home"></i> Home</a>
+      <a href="menu.html"><i class="fas fa-utensils"></i> Menu</a>
+      <a href="about.html"><i class="fas fa-info-circle"></i> About</a>
+      <a href="contact.html"><i class="fas fa-phone"></i> Contact</a>
+    </nav>
+    <div class="header-cta">
+      <button class="btn primary small" id="headerOrderBtn">Order Now</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero vip-hero">
+      <div class="hero-left">
+        <h1 class="enter">Hot & Fresh<br>Delivered to Your Door</h1>
+        <p class="enter delay">Premium fast-food experience with quick delivery and mouth-watering taste. Your satisfaction is our priority!</p>
+        <div class="cta-row enter delay2">
+          <a class="btn primary large" href="menu.html">
+            <i class="fas fa-burger"></i> Order Now
+          </a>
+          <a class="btn ghost" href="#specials">
+            <i class="fas fa-star"></i> Today's Special
+          </a>
+        </div>
+
+        <div class="features-mini enter delay3">
+          <div class="feature-mini">
+            <i class="fas fa-clock"></i>
+            <span>30 min delivery</span>
+          </div>
+          <div class="feature-mini">
+            <i class="fas fa-shield-alt"></i>
+            <span>Hygienic packaging</span>
+          </div>
+          <div class="feature-mini">
+            <i class="fas fa-tag"></i>
+            <span>Daily offers</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=900&q=80" alt="Delicious food" class="hero-img">
+        <div class="floating-badge">
+          <div class="badge-content">
+            <span class="badge-text">Most Popular</span>
+            <span class="badge-item">Zinger Burger</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Special Offers -->
+    <section id="specials" class="specials-section">
+      <div class="section-header">
+        <h2>Today's Special Offers</h2>
+        <p>Don't miss these amazing deals!</p>
+      </div>
+      <div class="specials-grid">
+        <div class="special-card highlight">
+          <div class="special-badge">50% OFF</div>
+          <h3>Family Deal</h3>
+          <p>2 Large Pizzas + 1.5L Drink</p>
+          <div class="price-old">₨ 2500</div>
+          <div class="price-new">₨ 1250</div>
+          <button class="btn primary">Grab Deal</button>
+        </div>
+        <div class="special-card">
+          <div class="special-badge">FREE</div>
+          <h3>Buy 1 Get 1</h3>
+          <p>On All Burgers Every Tuesday</p>
+          <div class="price-old">&nbsp;</div>
+          <div class="price-new">Buy 1 Get 1 Free</div>
+          <button class="btn primary">Order Now</button>
+        </div>
+        <div class="special-card">
+          <div class="special-badge">30% OFF</div>
+          <h3>Combo Deal</h3>
+          <p>Burger + Fries + Drink</p>
+          <div class="price-old">₨ 800</div>
+          <div class="price-new">₨ 560</div>
+          <button class="btn primary">Get Offer</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Items -->
+    <section class="preview popular vip-popular">
+      <div class="section-header">
+        <h2>Most Popular Items</h2>
+        <p>Customer favorites - always a hit!</p>
+      </div>
+      <div class="cards" id="home-cards"></div>
+    </section>
+
+    <!-- Features -->
+    <section class="features vip-features">
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-leaf"></i>
+        </div>
+        <h3>Fresh Ingredients</h3>
+        <p>Daily fresh vegetables and premium quality meat</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-bolt"></i>
+        </div>
+        <h3>Fast Delivery</h3>
+        <p>Track your order in real-time with our delivery app</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-lock"></i>
+        </div>
+        <h3>Secure Payment</h3>
+        <p>Multiple payment options including JazzCash & EasyPaisa</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-headset"></i>
+        </div>
+        <h3>24/7 Support</h3>
+        <p>Round the clock customer service for your convenience</p>
+      </div>
+    </section>
+
+    <!-- App Download -->
+    <section class="app-download">
+      <div class="app-content">
+        <div class="app-text">
+          <h2>Get Our Mobile App</h2>
+          <p>Order faster, get exclusive deals, and track your delivery in real-time with our mobile application.</p>
+          <div class="app-buttons">
+            <button class="btn app-btn">
+              <i class="fab fa-google-play"></i>
+              <div>
+                <span>GET IT ON</span>
+                <strong>Google Play</strong>
+              </div>
+            </button>
+            <button class="btn app-btn">
+              <i class="fab fa-apple"></i>
+              <div>
+                <span>Download on the</span>
+                <strong>App Store</strong>
+              </div>
+            </button>
+          </div>
+        </div>
+        <div class="app-image">
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=600&q=80" alt="Mobile App">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Delicious Bites</h3>
+        <p>Premium fast food experience with quality and taste you can trust.</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+          <a href="#"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-section">
+        <h4>Contact Info</h4>
+        <p><i class="fas fa-map-marker-alt"></i> Main Branch, Nawabshah</p>
+        <p><i class="fas fa-phone"></i> 03443312189</p>
+        <p><i class="fas fa-envelope"></i> lagharimuhammadsaleh345@gmail.com</p>
+        <p><i class="fas fa-clock"></i> 9:00 AM - 2:00 AM</p>
+      </div>
+      <div class="footer-section">
+        <h4>Newsletter</h4>
+        <p>Subscribe for special offers and updates</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="Your email address">
+          <button class="btn primary">Subscribe</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> Delicious Bites Pakistan. All rights reserved. | Powered by Jio</p>
+    </div>
+  </footer>
+
+  <!-- Cart Button -->
+  <button id="viewCartBtn" class="view-cart" aria-label="View cart">
+    <i class="fas fa-shopping-cart"></i>
+    <span id="cart-count">0</span>
+  </button>
+
+  <!-- Quick Action Buttons -->
+  <div class="quick-actions">
+    <button class="quick-btn" onclick="window.location.href='tel:02112345678'">
+      <i class="fas fa-phone"></i>
+    </button>
+    <button class="quick-btn" onclick="window.open('https://wa.me/923001234567', '_blank')">
+      <i class="fab fa-whatsapp"></i>
+    </button>
+  </div>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

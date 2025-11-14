@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Menu — Delicious Bites VIP</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=80&q=60" alt="logo" class="logo">
+      <div>
+        <h1>Delicious Bites</h1>
+        <p class="tag">Fast Food • Premium • Pakistan</p>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <a href="index.html"><i class="fas fa-home"></i> Home</a>
+      <a href="menu.html" class="active"><i class="fas fa-utensils"></i> Menu</a>
+      <a href="about.html"><i class="fas fa-info-circle"></i> About</a>
+      <a href="contact.html"><i class="fas fa-phone"></i> Contact</a>
+    </nav>
+    <div class="header-cta">
+      <button class="btn primary small" onclick="document.getElementById('viewCartBtn').click()">
+        <i class="fas fa-shopping-cart"></i> Cart <span id="header-cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="menu-page">
+    <!-- Menu Header -->
+    <section class="menu-header">
+      <div class="menu-hero">
+        <h1>Our Delicious Menu</h1>
+        <p>Explore our wide range of burgers, pizzas, sides, and more. All prices in Pakistani Rupees (₨)</p>
+        <div class="menu-stats">
+          <div class="stat">
+            <strong>50+</strong>
+            <span>Items</span>
+          </div>
+          <div class="stat">
+            <strong>30min</strong>
+            <span>Avg Prep Time</span>
+          </div>
+          <div class="stat">
+            <strong>4.8★</strong>
+            <span>Rating</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Filters -->
+    <section class="category-filters">
+      <div class="filters-container">
+        <button class="filter-btn active" data-cat="all">
+          <i class="fas fa-th-large"></i> All Items
+        </button>
+        <button class="filter-btn" data-cat="burgers">
+          <i class="fas fa-burger"></i> Burgers
+        </button>
+        <button class="filter-btn" data-cat="pizzas">
+          <i class="fas fa-pizza-slice"></i> Pizzas
+        </button>
+        <button class="filter-btn" data-cat="sides">
+          <i class="fas fa-french-fries"></i> Sides
+        </button>
+        <button class="filter-btn" data-cat="drinks">
+          <i class="fas fa-glass-whiskey"></i> Drinks
+        </button>
+        <button class="filter-btn" data-cat="desserts">
+          <i class="fas fa-ice-cream"></i> Desserts
+        </button>
+      </div>
+    </section>
+
+    <!-- Menu Grid -->
+    <section id="menu-grid" class="menu-grid"></section>
+
+    <!-- Special Banner -->
+    <section class="special-banner">
+      <div class="banner-content">
+        <h3>🎉 Weekend Special!</h3>
+        <p>Get 25% off on all orders above ₨ 1500. Use code: <strong>WEEKEND25</strong></p>
+        <button class="btn white">Order Now</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Item Modal -->
+  <div id="itemModal" class="modal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="close" aria-label="Close modal">&times;</button>
+      <img id="modal-img" src="" alt="">
+      <div class="modal-body">
+        <h3 id="modal-title"></h3>
+        <p id="modal-desc"></p>
+        <div class="modal-price" id="modal-price"></div>
+        <div class="quantity-selector">
+          <label>Quantity:</label>
+          <div class="qty-controls">
+            <button class="qty-btn" id="qty-minus">-</button>
+            <input type="number" id="modal-qty" value="1" min="1" max="10">
+            <button class="qty-btn" id="qty-plus">+</button>
+          </div>
+        </div>
+        <button id="modal-order" class="btn primary large">
+          <i class="fas fa-cart-plus"></i> Add to Cart
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart Sidebar -->
+  <aside id="cartSidebar" class="cart-sidebar" aria-label="Shopping cart">
+    <div class="cart-header">
+      <h3><i class="fas fa-shopping-cart"></i> Your Order</h3>
+      <button class="close-cart">&times;</button>
+    </div>
+    <div class="cart-body">
+      <ul id="cart-items"></ul>
+      <div class="cart-empty" id="cart-empty">
+        <i class="fas fa-shopping-cart"></i>
+        <p>Your cart is empty</p>
+        <a href="menu.html" class="btn primary">Browse Menu</a>
+      </div>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total:</span>
+        <span>₨<strong id="cart-total">0</strong></span>
+      </div>
+      <div class="cart-actions">
+        <button id="clearCartBtn" class="btn ghost">Clear Cart</button>
+        <button id="checkoutBtn" class="btn primary">Proceed to Checkout</button>
+      </div>
+    </div>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Delicious Bites</h3>
+        <p>Serving quality food since 2010</p>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+      </div>
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <p>Nawabshah, Pakistan</p>
+        <p>03443312189</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> Delicious Bites Pakistan — Powered by Jio</p>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
